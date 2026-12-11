@@ -87,3 +87,4 @@ Volví a mostrar la lista para comprobar los cambios realizados en cada computad
 Por último, seleccioné la opción 6 para finalizar el programa.
 
 <img width="1045" height="620" alt="Captura de pantalla 2026-12-09 234306" src="https://github.com/user-attachments/assets/7b1597b1-1457-4121-b03b-cccea4b04d04" />
+
