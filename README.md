@@ -9,21 +9,28 @@ Para este proyecto realicé un programa en C++ que permite llevar el control de 
 
 El programa cuenta con un menú donde se pueden asignar computadoras, liberarlas, reportar daños, repararlas y ver la información de cada una.
 
-### Elementos que utilicé
+## Datos de entrada
 
-- Clases y objetos.
-- Atributos privados.
-- Constructor.
-- Getters y setters.
-- Vector.
-- If y else.
-- For y while.
-- Switch.
-- Validación de datos.
+- Código de la computadora.
+- Marca de la computadora.
+- Cantidad de memoria RAM.
+- Opción seleccionada en el menú.
+- Computadora que se desea seleccionar.
 
-### Código del programa
+## Proceso
 
-El código que utilicé se encuentra en el archivo [main.cpp](main.cpp).
+Primero se registran las computadoras y se guardan en un vector. El programa verifica que la memoria RAM sea mayor que cero.
+
+Luego se muestra un menú que permite asignar, liberar, reportar daños, reparar y mostrar las computadoras registradas.
+
+Antes de asignar una computadora, el programa verifica que esté disponible y que no esté dañada.
+
+## Datos de salida
+
+- Información de las computadoras registradas.
+- Estado de cada computadora: disponible, ocupada o dañada.
+- Mensajes de confirmación de las operaciones realizadas.
+- Mensajes de error cuando una operación no se puede realizar.
 
 ## Evidencias del funcionamiento
 
@@ -32,7 +39,6 @@ El código que utilicé se encuentra en el archivo [main.cpp](main.cpp).
 Primero registré tres computadoras con diferentes códigos, marcas y cantidades de memoria RAM.
 
 <img width="1354" height="714" alt="Captura de pantalla 2026-12-09 233203 - copia" src="https://github.com/user-attachments/assets/ea6778cc-0886-44d2-a7f5-a20141cb2119" />
-
 
 ### 2. Validación de la memoria RAM
 
@@ -81,7 +87,3 @@ Volví a mostrar la lista para comprobar los cambios realizados en cada computad
 Por último, seleccioné la opción 6 para finalizar el programa.
 
 <img width="1045" height="620" alt="Captura de pantalla 2026-12-09 234306" src="https://github.com/user-attachments/assets/7b1597b1-1457-4121-b03b-cccea4b04d04" />
-
-## Conclusión
-
-Con esta práctica pude comprender mejor cómo funcionan las clases y los objetos en C++. También pude practicar el uso de vectores, condiciones y ciclos. Me pareció interesante ver cómo el programa cambia el estado de las computadoras dependiendo de la opción que selecciono en el menú.
