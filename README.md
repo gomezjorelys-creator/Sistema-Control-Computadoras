@@ -11,27 +11,38 @@ El programa cuenta con un menú donde se pueden asignar computadoras, liberarlas
 
 ## Datos de entrada
 
-- Código de la computadora.
+Para que el programa pueda funcionar, el usuario debe introducir los siguientes datos:
+
+- Cantidad de computadoras que desea registrar.
+- Código de cada computadora.
 - Marca de la computadora.
 - Cantidad de memoria RAM.
-- Opción seleccionada en el menú.
-- Computadora que se desea seleccionar.
+- Número de la opción que desea realizar en el menú.
+- Computadora con la que desea trabajar.
 
 ## Proceso
 
-Primero se registran las computadoras y se guardan en un vector. El programa verifica que la memoria RAM sea mayor que cero.
+Lo primero que hace el programa es pedir los datos de las computadoras del laboratorio. Estos datos se guardan en un vector utilizando la clase Computadora.
 
-Luego se muestra un menú que permite asignar, liberar, reportar daños, reparar y mostrar las computadoras registradas.
+También se verifica que la memoria RAM sea mayor que cero, ya que no se pueden registrar computadoras con una cantidad de memoria negativa o igual a cero.
 
-Antes de asignar una computadora, el programa verifica que esté disponible y que no esté dañada.
+Cuando se registran las computadoras, todas comienzan disponibles y sin daños. Luego aparece un menú que le permite al usuario asignar una computadora, liberarla, reportar un daño, repararla o ver todas las computadoras registradas.
+
+Si una computadora está ocupada o dañada, el programa no permite asignarla y muestra un mensaje explicando la situación.
+
+El usuario puede seguir utilizando las opciones del menú las veces que necesite, hasta que decida salir del programa.
 
 ## Datos de salida
 
-- Información de las computadoras registradas.
-- Estado de cada computadora: disponible, ocupada o dañada.
-- Mensajes de confirmación de las operaciones realizadas.
-- Mensajes de error cuando una operación no se puede realizar.
+Después de introducir los datos y realizar las operaciones, el programa muestra los siguientes resultados:
 
+- Código, marca y memoria RAM de cada computadora.
+- Estado de las computadoras, indicando si están disponibles, ocupadas o dañadas.
+- Mensajes que indican si una computadora fue asignada o liberada correctamente.
+- Mensajes que indican si una computadora fue reportada como dañada o reparada.
+- Mensajes de error cuando se introduce una cantidad de memoria RAM incorrecta.
+- Mensajes cuando no se puede realizar alguna operación.
+- Lista de todas las computadoras registradas en el laboratorio.
 ## Evidencias del funcionamiento
 
 ### 1. Registro de computadoras
