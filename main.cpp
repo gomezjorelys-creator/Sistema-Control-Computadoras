@@ -206,7 +206,8 @@ int main() {
             cout << "Ingrese una RAM mayor que cero: ";
             cin >> ram;
         }
-
+        cin.ignore(10000, '\n');
+        
         // Creo el objeto y lo agrego al vector
         Computadora computadora(codigo, marca, ram);
         computadoras.push_back(computadora);
