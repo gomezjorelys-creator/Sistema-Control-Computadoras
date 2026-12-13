@@ -190,7 +190,7 @@ int main() {
         cout << "\nComputadora numero " << i + 1 << endl;
 
         cout << "Codigo: ";
-        cin >> codigo;
+        getline(cin >> ws, codigo);
 
         cout << "Marca: ";
         getline(cin >> ws, marca);
